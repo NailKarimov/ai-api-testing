@@ -19,6 +19,8 @@ Click these links: opening an `.html` file in the file list shows its source cod
 Testing the APIs that AI assistants use: an **MCP server** of our own and an **LLM endpoint** built on Claude. The
 tests check what the model sees, what it is allowed to do, and whether its answers can be trusted.
 
+## At a glance
+
 |                        |                                                                                                                                                                                                   |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | own MCP server `fx-mcp` (tools, resources, prompts; stdio and Streamable HTTP with scopes) and own LLM endpoint `fx-assistant` (Claude Haiku 5.5 with tool use and structured output)             |
